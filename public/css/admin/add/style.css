@@ -1,0 +1,96 @@
+/* Reset cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Body (trong layout.php cần body mở rộng) */
+body {
+    background-color: #ffffff;
+}
+
+/* Container chính */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+/* Form */
+form {
+    background-color: #e8f5e9; /* Xanh lá nhạt */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 100, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Tiêu đề form */
+form h2 {
+    text-align: center;
+    color: #2e7d32; /* Xanh lá đậm */
+    margin-bottom: 20px;
+}
+
+/* Nhóm form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Label */
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #1b5e20;
+    font-weight: bold;
+}
+
+/* Input */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #a5d6a7;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+/* Khi focus vào input */
+.form-group input:focus {
+    border-color: #388e3c;
+}
+
+/* Nút */
+.btn {
+    padding: 12px 20px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    display: block;
+    width: 100%;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #388e3c;
+}
+
+/* Nếu có link */
+a {
+    text-decoration: none;
+    color: #2e7d32;
+}
+
+a:hover {
+    color: #1b5e20;
+}

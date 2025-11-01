@@ -1,0 +1,89 @@
+/* Reset cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Body với nền trắng, canh giữa form */
+body {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form chính */
+form {
+    background-color: #e8f5e9; /* Xanh lá nhạt */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 100, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Tiêu đề */
+form h2 {
+    text-align: center;
+    color: #2e7d32; /* Xanh lá đậm */
+    margin-bottom: 20px;
+}
+
+/* Ô input */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #a5d6a7;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+/* Input khi focus */
+form input:focus {
+    border-color: #388e3c;
+}
+
+/* Nút submit */
+form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #388e3c;
+}
+
+/* Đoạn văn dưới cùng */
+form p {
+    text-align: center;
+    margin-top: 15px;
+    color: #2e7d32;
+}
+
+/* Link đăng nhập */
+form a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+form a:hover {
+    color: #1b5e20;
+    text-decoration: none;
+}

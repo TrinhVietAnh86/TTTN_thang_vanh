@@ -1,0 +1,95 @@
+/* Reset & font */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Tiêu đề */
+h2 {
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+
+/* Thông báo lỗi */
+p[style*="color: red"] {
+    margin-bottom: 15px;
+}
+
+/* Form */
+form {
+    background-color: #e8f5e9; /* nền xanh nhạt */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 100, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+}
+
+/* Label */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+/* Input & Select */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #a5d6a7;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #388e3c;
+}
+
+/* Nút Submit */
+form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #388e3c;
+}
+
+/* Link phía dưới */
+p a {
+    margin-top: 20px;
+    display: inline-block;
+    text-decoration: none;
+    color: #2e7d32;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+p a:hover {
+    color: #1b5e20;
+}
